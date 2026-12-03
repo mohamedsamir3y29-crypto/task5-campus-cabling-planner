@@ -1,0 +1,27 @@
+# Campus network from the lecture: 6 buildings, 9 possible cables.
+# building  <letter> <name>
+# cable     <building> <building> <cost>
+# pos       <building> <x> <y>        (optional, only used for the picture)
+building A Server Room
+building B Lab 1
+building C Lab 2
+building D Hall 1
+building E Hall 2
+building F Library
+
+cable A B 4
+cable A C 3
+cable B C 2
+cable B D 7
+cable C D 5
+cable C E 8
+cable D E 2
+cable D F 6
+cable E F 3
+
+pos A 0 1
+pos B 1 2
+pos C 1 0
+pos D 3 2
+pos E 3 0
+pos F 4 1
